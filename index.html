@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Робота з DOM</title>
+    <style>
+        .menu-item {
+            padding: 5px;
+            margin: 2px 0;
+        }
+        .active {
+            background-color: yellow;
+        }
+        .hidden {
+            display: none;
+        }
+        .traffic-light {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: grey;
+            margin: 10px auto;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="title">Ласкаво просимо!</h1>
+
+    <ul class="menu">
+        <li class="menu-item">Головна</li>
+        <li class="menu-item">Про нас</li>
+        <li class="menu-item">Контакти</li>
+    </ul>
+
+    <button class="btn">Змінити стиль</button>
+
+    <div id="traffic">
+        <div id="red" class="traffic-light"></div>
+        <div id="yellow" class="traffic-light"></div>
+        <div id="green" class="traffic-light"></div>
+    </div>
+    <button id="manual">Ручне перемикання</button>
+
+    <script src="./JS/script.js"></script>
+</body>
+</html>
